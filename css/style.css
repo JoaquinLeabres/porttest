@@ -128,20 +128,3 @@ h1 { font-size: 3.8rem; }
 .gallery-placeholder { padding: 12px; }
 }
 
-/* Black outline on lime text over light backgrounds */
-.hero-section .accent-text {
-  -webkit-text-stroke: 3px var(--ink);
-  paint-order: stroke fill;           /* outline sits outside the letters */
-}
-
-.hero-section .eyebrow,
-.goals-section .goal-item > span:first-child,
-.goals-section .goal-arrow {
-  -webkit-text-stroke: 3px var(--ink);
-  paint-order: stroke fill; /**/
-}
-
-.goals-section .accent-text {
-  -webkit-text-stroke: 3px var(--ink);
-  paint-order: stroke fill;
-}
