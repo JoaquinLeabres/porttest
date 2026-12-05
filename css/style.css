@@ -4,7 +4,7 @@
   --ink: #101214;
   --panel: #191d20;
   --panel-2: #22282b;
-  --paper: #f0eee7;
+  --paper: #ECE8E1;
   --muted: #a7aaa5;
   --orange: #D8FA00;
   --yellow: #D8FA00;
@@ -139,4 +139,9 @@ h1 { font-size: 3.8rem; }
 .goals-section .goal-arrow {
   -webkit-text-stroke: 3px var(--ink);
   paint-order: stroke fill; /**/
+}
+
+.goals-section .accent-text {
+  -webkit-text-stroke: 3px var(--ink);
+  paint-order: stroke fill;
 }
