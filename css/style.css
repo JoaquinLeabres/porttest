@@ -128,24 +128,15 @@ h1 { font-size: 3.8rem; }
 .gallery-placeholder { padding: 12px; }
 }
 
-/* Lime on light backgrounds: black text, lime used as a highlight */
-.hero-section .eyebrow,
-.goals-section .eyebrow { color: var(--ink); }
-
-.hero-section .status-dot { border: 1px solid var(--ink); }
-
+/* Black outline on lime text over light backgrounds */
 .hero-section .accent-text {
-  color: var(--ink);
-  background: var(--orange);          /* lime marker highlight */
-  padding: 0 .12em;
-  box-decoration-break: clone;        /* keeps the highlight clean if the text wraps */
-  -webkit-box-decoration-break: clone;
+  -webkit-text-stroke: 3px var(--ink);
+  paint-order: stroke fill;           /* outline sits outside the letters */
 }
 
-.goals-section .goal-item > span:first-child {
-  color: var(--ink);
-  background: var(--orange);
-  padding: 2px 6px;
-  align-self: start;
+.hero-section .eyebrow,
+.goals-section .goal-item > span:first-child,
+.goals-section .goal-arrow {
+  -webkit-text-stroke: 3px var(--ink);
+  paint-order: stroke fill;
 }
-.goals-section .goal-arrow { color: var(--ink); }
