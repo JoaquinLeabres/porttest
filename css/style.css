@@ -138,5 +138,5 @@ h1 { font-size: 3.8rem; }
 .goals-section .goal-item > span:first-child,
 .goals-section .goal-arrow {
   -webkit-text-stroke: 3px var(--ink);
-  paint-order: stroke fill;
+  paint-order: stroke fill; /**/
 }
