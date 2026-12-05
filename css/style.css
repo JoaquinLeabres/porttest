@@ -127,3 +127,25 @@ h1 { font-size: 3.8rem; }
 .about-text { padding: 0; }
 .gallery-placeholder { padding: 12px; }
 }
+
+/* Lime on light backgrounds: black text, lime used as a highlight */
+.hero-section .eyebrow,
+.goals-section .eyebrow { color: var(--ink); }
+
+.hero-section .status-dot { border: 1px solid var(--ink); }
+
+.hero-section .accent-text {
+  color: var(--ink);
+  background: var(--orange);          /* lime marker highlight */
+  padding: 0 .12em;
+  box-decoration-break: clone;        /* keeps the highlight clean if the text wraps */
+  -webkit-box-decoration-break: clone;
+}
+
+.goals-section .goal-item > span:first-child {
+  color: var(--ink);
+  background: var(--orange);
+  padding: 2px 6px;
+  align-self: start;
+}
+.goals-section .goal-arrow { color: var(--ink); }
