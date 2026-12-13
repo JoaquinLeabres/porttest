@@ -1,27 +1,10 @@
-PERSONAL PORTFOLIO WEBSITE
+Put your pictures in this folder. Any file that is missing just shows the colored placeholder.
 
-PROJECT STRUCTURE
-- index.html                 Main HTML page
-- css/style.css              General styling, colors, typography, and component appearance
-- css/flexbox.css            Flexbox layouts
-- css/grid.css               CSS Grid layouts
-- css/bootstrap-custom.css   Custom Bootstrap component styling
-- js/script.js               General JavaScript interactions
-- js/bootstrap.js            Bootstrap navbar behavior
-- js/vue.js                  Small Vue 3 enhancement for the current year in the footer
-
-FRAMEWORKS
-- Bootstrap 5.3 is loaded from the official CDN.
-- Vue 3 is loaded from the Vue CDN.
-- Bootstrap and Vue are kept separate from the project's own CSS and JavaScript files.
-
-COLOR UPDATE
-- The former yellow accent has been replaced with #D8FA00.
-
-HOW TO RUN
-1. Extract the ZIP file.
-2. Open the folder in VS Code.
-3. Open index.html using Live Server.
-4. Replace the filler text and image placeholders with your own information.
-
-An internet connection is needed for the Bootstrap and Vue CDN files and Google Fonts.
+me1.jpg                      hero photo (3:4)
+school.jpg, project.jpg      education / project switcher (landscape or square)
+img7.jpg img5.jpg img6.jpg img9.jpg   first four gallery photos
+gallery-05.jpg ... gallery-12.jpg     the other gallery photos
+play/valorant.jpg, play/marvel-rivals.jpg, play/fortnite.jpg, play/league-of-legends.jpg,
+play/genshin-impact.jpg, play/dishonored.jpg     tall cards (2:3) for PLAY
+listen/malcolm-todd.jpg ...   cards for LISTEN (name = title in lowercase with dashes)
+watch/show-1.jpg ...          cards for WATCH
