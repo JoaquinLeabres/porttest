@@ -504,3 +504,14 @@ footer .tag:first-child {
     scroll-behavior: auto !important;
   }
 }
+.res ul {
+  padding-left: 20px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.res li {
+  margin-bottom: 12px;
+}
+.res h2 {
+  font-size: 32px;
+}
